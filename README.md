@@ -1,4 +1,4 @@
-# waynesvillesmartstorage-com
+# Waynesville Smart Storage
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,93 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-waynesvillesmartstorage-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://waynesvillesmartstorage.com/
+Waynesville Smart Storage provides self‑storage units in Waynesville, NC, offering climate‑controlled and drive‑up options. Customers can browse unit availability, reserve and sign leases online, and receive a 24/7 gate PIN for secure access. The service emphasizes digital convenience, month‑to‑month rentals, and flexible payment options, including ACH autopay discounts. It serves residential and commercial clients needing secure, climate‑controlled storage for furniture, documents, tools, and more.
+
+**Areas:** Self-Storage · Storage · Waynesville · North Carolina · Cloud-Enabled
+
+## Waynesville Smart Storage on APIs.io
+
+Everything profiled for Waynesville Smart Storage is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/waynesvillesmartstorage-com/](https://apis.io/providers/waynesvillesmartstorage-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Waynesville Smart Storage API](https://apis.io/apis/waynesvillesmartstorage-com/waynesville-smart-storage-api/) — Self‑storage service API (no public machine‑readable contract found).
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Waynesville Smart Storage Domain Security](https://apis.io/security/waynesvillesmartstorage-com/waynesvillesmartstorage-com-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://waynesvillesmartstorage.com/)
+- [Documentation](https://waynesvillesmartstorage.com/faq)
+- [Terms of service](https://waynesvillesmartstorage.com/terms)
+- [Privacy policy](https://waynesvillesmartstorage.com/privacy)
+
+## API Evangelist rating
+
+**Kin Score 9.9** — minimal · rubric 0.30.0 · scored 2026-11-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 56.7 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 9.5 |
+| Access clarity | 17.0 |
+
+**Agent readiness 4.1** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/waynesvillesmartstorage-com/](https://apis.io/providers/waynesvillesmartstorage-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Waynesville Smart Storage: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/waynesvillesmartstorage-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
